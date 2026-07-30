@@ -1,0 +1,110 @@
+**********************
+PowerShell transcript start
+Start time: 20260717093701
+Username: DESKTOP-NDTJMEH\Gabby
+RunAs User: DESKTOP-NDTJMEH\Gabby
+Configuration Name: 
+Machine: DESKTOP-NDTJMEH (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Program Files\PowerShell\7\pwsh.dll -ExecutionPolicy Bypass -File C:\Users\Gabby\OneDrive\Desktop\Toolkit\Toolkit.ps1
+Process ID: 13568
+PSVersion: 7.6.3
+PSEdition: Core
+GitCommitId: 7.6.3
+OS: Microsoft Windows 10.0.26200
+Platform: Win32NT
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1, 6.0, 7.0
+PSRemotingProtocolVersion: 2.4
+SerializationVersion: 1.1.0.1
+WSManStackVersion: 3.0
+**********************
+Logging full results to: C:\Users\Gabby\OneDrive\Desktop\Toolkit\Reports\ToolkitReport_DESKTOP-NDTJMEH_2026-07-17_09-37-01.txt
+
+Hardware Information
+============================================
+
+Manufacturer: Dell Inc.
+Model:        Latitude 3410
+Serial:       BM3B663
+
+CPU: Intel(R) Core(TM) i3-10110U CPU @ 2.10GHz
+Memory:        16 GB @ 2667 MHz
+Graphics:      Intel(R) UHD Graphics
+
+Drive:     SKHynix_HFM512GDHTNI-87A0B
+Type:      SSD
+Capacity:  477 GB
+
+Operating System: Microsoft Windows 11 Pro Education
+Version:          10.0.26200
+
+System Diagnostics
+============================================
+
+Drive Health
+Drive:     SKHynix_HFM512GDHTNI-87A0B
+Status:    Healthy
+
+Device Manager
+============================================
+No device errors detected.
+
+Windows Update
+============================================
+Searching for available updates...
+Update search complete.
+
+Status:            Updates Available
+Updates Found:     1
+
+===============================================
+Starting Automatic Repairs...
+===============================================
+
+Running DISM RestoreHealth...
+
+Deployment Image Servicing and Management tool
+Version: 10.0.26100.8737
+
+Image Version: 10.0.26200.8875
+
+[==========================100.0%==========================] The restore operation completed successfully.
+The operation completed successfully.
+
+DISM completed successfully.
+
+Running System File Checker...
+
+
+Beginning system scan.  This process will take some time.
+
+Beginning verification phase of system scan.
+Verification 100% complete.
+
+Windows Resource Protection found corrupt files and successfully repaired them.
+For online repairs, details are included in the CBS log file located at
+windir\Logs\CBS\CBS.log. For example C:\Windows\Logs\CBS\CBS.log. For offline
+repairs, details are included in the log file provided by the /OFFLOGFILE flag.
+
+SFC completed successfully.
+
+Check Disk
+============================================
+
+
+CHKDSK skipped.
+
+============================================
+               Summary
+============================================
+
+[ATTENTION] 1 Windows update(s) available
+[OK] DISM RestoreHealth completed successfully
+[OK] System File Checker completed successfully
+[INFO] CHKDSK was skipped by user
+
+============================================
+
+**********************
+PowerShell transcript end
+End time: 20260717103445
+**********************
